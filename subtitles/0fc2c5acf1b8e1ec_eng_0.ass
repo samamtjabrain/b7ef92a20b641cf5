@@ -1,0 +1,119 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:39.69,0:00:41.65,Default,,0,0,0,,{\i1}[woman] {\i0}<span style="style2">Like millions of others,{\i0}
+Dialogue: 0,0:00:41.73,0:00:45.48,Default,,0,0,0,,{\i1}I'd heard Zima announce{\i0}\N{\i1}the unveiling of his final work of art.{\i0}
+Dialogue: 0,0:00:46.64,0:00:51.35,Default,,0,0,0,,{\i1}Over the years, I'd asked many times{\i0}\N{\i1}for interviews and was always rejected.{\i0}
+Dialogue: 0,0:00:51.48,0:00:54.44,Default,,0,0,0,,{\i1}Now, for whatever reason, {\i0}
+Dialogue: 0,0:00:54.56,0:00:58.52,Default,,0,0,0,,{\an8}{\i1}Zima Blue had requested to speak with me.{\i0}
+Dialogue: 0,0:00:59.69,0:01:05.61,Default,,0,0,0,,{\an8}{\i1}I couldn't decide whether the blue was{\i0}\N{\i1}a closer match to the sky or to the sea.{\i0}
+Dialogue: 0,0:01:06.39,0:01:07.64,Default,,0,0,0,,{\i1}Neither, really.{\i0}
+Dialogue: 0,0:01:08.39,0:01:12.64,Default,,0,0,0,,{\i1}Zima Blue, it was a precise thing.{\i0}
+Dialogue: 0,0:01:14.52,0:01:17.02,Default,,0,0,0,,{\i1}Little is known about Zima's history.{\i0}
+Dialogue: 0,0:01:17.56,0:01:21.14,Default,,0,0,0,,{\i1}It was said that he started his art career{\i0}\N{\i1}in portraiture,{\i0}
+Dialogue: 0,0:01:22.27,0:01:26.27,Default,,0,0,0,,{\i1}but for Zima, the human form{\i0}\N{\i1}was too small a subject.{\i0}
+Dialogue: 0,0:01:27.06,0:01:30.69,Default,,0,0,0,,{\i1}The search for deeper meaning{\i0}\N{\i1}caused him to look further...{\i0}
+Dialogue: 0,0:01:32.39,0:01:34.35,Default,,0,0,0,,{\i1}to the cosmos itself.{\i0}
+Dialogue: 0,0:01:36.89,0:01:39.60,Default,,0,0,0,,{\i1}That's how the mural work started.{\i0}
+Dialogue: 0,0:01:43.19,0:01:45.98,Default,,0,0,0,,{\i1}They were undeniably brilliant.{\i0}
+Dialogue: 0,0:01:48.60,0:01:53.23,Default,,0,0,0,,{\i1}One day, Zima unveiled a mural{\i0}\N{\i1}that had something different about it.{\i0}
+Dialogue: 0,0:01:54.56,0:01:59.35,Default,,0,0,0,,{\i1}In the middle of the canvas{\i0}\N{\i1}was a tiny blue square.{\i0}
+Dialogue: 0,0:02:00.06,0:02:02.19,Default,,0,0,0,,{\i1}-The square was just the beginning.{\i0}\N<span style="style1">-[crowd murmurs]{\i0}
+Dialogue: 0,0:02:02.52,0:02:04.56,Default,,0,0,0,,{\i1}[Claire] {\i0}<span style="style2">Over the next several decades,{\i0}
+Dialogue: 0,0:02:04.64,0:02:08.22,Default,,0,0,0,,{\i1}the abstract shapes changed{\i0}\N{\i1}and became more dominant.{\i0}
+Dialogue: 0,0:02:08.81,0:02:11.98,Default,,0,0,0,,{\i1}But, always,{\i0}\N{\i1}the shade of blue was the same.{\i0}
+Dialogue: 0,0:02:13.10,0:02:14.73,Default,,0,0,0,,{\i1}It was Zima Blue.{\i0}
+Dialogue: 0,0:02:15.39,0:02:21.02,Default,,0,0,0,,{\i1}Before very long, Zima unveiled{\i0}\N{\i1}the first of his entirely blue murals.{\i0}
+Dialogue: 0,0:02:21.77,0:02:25.69,Default,,0,0,0,,{\i1}It was considered by many to be{\i0}\N{\i1}as far as Zima could take things.{\i0}
+Dialogue: 0,0:02:26.77,0:02:28.73,Default,,0,0,0,,{\i1}They couldn't have been more wrong.{\i0}
+Dialogue: 0,0:02:31.27,0:02:34.27,Default,,0,0,0,,{\i1}When most people speak about{\i0}\N{\i1}his Blue Period,{\i0}
+Dialogue: 0,0:02:34.35,0:02:39.02,Default,,0,0,0,,{\i1}they mean the era of{\i0}\N{\i1}the truly huge murals...{\i0}
+Dialogue: 0,0:02:40.23,0:02:43.15,Default,,0,0,0,,{\i1}but Zima was just getting started.{\i0}
+Dialogue: 0,0:02:48.98,0:02:54.48,Default,,0,0,0,,{\i1}It was a certain level of spectacle{\i0}\N{\i1}that made Zima truly famous,{\i0}
+Dialogue: 0,0:02:54.89,0:02:57.47,Default,,0,0,0,,{\i1}-even to those with no interest in art.{\i0}\N<span style="style1">-[crowd murmurs]{\i0}
+Dialogue: 0,0:03:00.73,0:03:02.86,Default,,0,0,0,,{\i1}But fame was never the point.{\i0}
+Dialogue: 0,0:03:06.60,0:03:11.10,Default,,0,0,0,,{\i1}In spite of all his success,{\i0}\N{\i1}Zima was still dissatisfied{\i0}
+Dialogue: 0,0:03:12.56,0:03:18.69,Default,,0,0,0,,{\an8}{\i1}and what he did next was, for many,{\i0}\N{\i1}too extreme a sacrifice to make for art.{\i0}
+Dialogue: 0,0:03:27.39,0:03:29.35,Default,,0,0,0,,{\i1}-[Zima] Glad you could make it, Claire.{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:03:30.64,0:03:31.60,Default,,0,0,0,,{\i1}How was the flight?{\i0}
+Dialogue: 0,0:03:33.98,0:03:35.23,Default,,0,0,0,,{\i1}Relax, Claire.{\i0}
+Dialogue: 0,0:03:36.44,0:03:37.52,Default,,0,0,0,,{\i1}Hi.{\i0}
+Dialogue: 0,0:03:38.56,0:03:41.77,Default,,0,0,0,,{\i1}Some people find me intimidating,{\i0}\N{\i1}but they quickly get over it.{\i0}
+Dialogue: 0,0:03:42.48,0:03:46.52,Default,,0,0,0,,{\i1}It's been over 100 years{\i0}\N{\i1}since I've spoken to the press.{\i0}
+Dialogue: 0,0:03:46.60,0:03:51.06,Default,,0,0,0,,{\i1}I've invited you here because{\i0}\N{\i1}I want you to help me tell my story.{\i0}
+Dialogue: 0,0:03:52.14,0:03:54.22,Default,,0,0,0,,{\i1}Shall we take a little walk?{\i0}
+Dialogue: 0,0:03:56.14,0:04:00.22,Default,,0,0,0,,{\i1}[Claire] {\i0}<span style="style2">He was a handsome man,{\i0}\N<span style="style2">even after all his transformations.{\i0}
+Dialogue: 0,0:04:00.94,0:04:03.40,Default,,0,0,0,,{\i1}There was a planet called Kharkov Eight.{\i0}
+Dialogue: 0,0:04:03.89,0:04:07.47,Default,,0,0,0,,{\i1}It specialized in{\i0}\N{\i1}illicit cybernetic modifications.{\i0}
+Dialogue: 0,0:04:09.27,0:04:13.10,Default,,0,0,0,,{\i1}He underwent radical biological procedures{\i0}
+Dialogue: 0,0:04:13.19,0:04:16.65,Default,,0,0,0,,{\i1}that enabled him to tolerate{\i0}\N{\i1}extreme environments{\i0}
+Dialogue: 0,0:04:16.73,0:04:19.40,Default,,0,0,0,,{\i1}without the burden of a protective suit.{\i0}
+Dialogue: 0,0:04:20.56,0:04:23.64,Default,,0,0,0,,{\i1}His eyes could see in any known spectrum.{\i0}
+Dialogue: 0,0:04:24.56,0:04:27.06,Default,,0,0,0,,{\i1}He no longer breathed oxygen.{\i0}
+Dialogue: 0,0:04:27.14,0:04:31.10,Default,,0,0,0,,{\i1}His skin was replaced with{\i0}\N{\i1}pressurized polymer{\i0}
+Dialogue: 0,0:04:31.19,0:04:36.23,Default,,0,0,0,,{\i1}and so he ventured forth{\i0}\N{\i1}to commune with the cosmos.{\i0}
+Dialogue: 0,0:04:39.44,0:04:42.19,Default,,0,0,0,,{\i1}But what Zima eventually realized{\i0}
+Dialogue: 0,0:04:42.27,0:04:45.73,Default,,0,0,0,,{\i1}is that the cosmos was already speaking{\i0}\N{\i1}its own truth{\i0}
+Dialogue: 0,0:04:46.10,0:04:48.52,Default,,0,0,0,,{\i1}far better than he ever could.{\i0}
+Dialogue: 0,0:04:53.94,0:04:56.77,Default,,0,0,0,,{\i1}My search for truth has led me here,{\i0}
+Dialogue: 0,0:04:58.06,0:05:01.10,Default,,0,0,0,,{\i1}to what will be my final piece.{\i0}
+Dialogue: 0,0:05:02.44,0:05:06.48,Default,,0,0,0,,{\i1}At last, I understand the thing{\i0}\N{\i1}I sought through my art.{\i0}
+Dialogue: 0,0:05:07.02,0:05:10.85,Default,,0,0,0,,{\i1}And what does this swimming pool{\i0}\N{\i1}have to do with that?{\i0}
+Dialogue: 0,0:05:11.10,0:05:13.81,Default,,0,0,0,,{\i1}It's not just {\i0}<span style="style2">any {\i0}{\i1}swimming pool.{\i0}
+Dialogue: 0,0:05:14.73,0:05:18.31,Default,,0,0,0,,{\i1}Long ago, it belonged to{\i0}\N{\i1}a talented young woman{\i0}
+Dialogue: 0,0:05:18.39,0:05:21.02,Default,,0,0,0,,{\i1}with a keen interest{\i0}\N{\i1}in practical robotics.{\i0}
+Dialogue: 0,0:05:21.31,0:05:25.44,Default,,0,0,0,,{\i1}She created dozens of robots{\i0}\N{\i1}to do odd jobs around her house,{\i0}
+Dialogue: 0,0:05:25.52,0:05:30.69,Default,,0,0,0,,{\i1}but she was especially fond of the one{\i0}\N{\i1}she'd created to clean her swimming pool.{\i0}
+Dialogue: 0,0:05:31.19,0:05:35.94,Default,,0,0,0,,{\i1}The little machine toiled endlessly,{\i0}\N{\i1}scrubbing the ceramic sides of the pool.{\i0}
+Dialogue: 0,0:05:37.10,0:05:40.56,Default,,0,0,0,,{\i1}But the young woman wasn't satisfied{\i0}\N{\i1}with the job it did.{\i0}
+Dialogue: 0,0:05:41.02,0:05:43.52,Default,,0,0,0,,{\i1}So she gave it a full color vision system{\i0}
+Dialogue: 0,0:05:43.60,0:05:46.73,Default,,0,0,0,,{\i1}and a brain large enough to process{\i0}\N{\i1}the visual data{\i0}
+Dialogue: 0,0:05:46.81,0:05:48.85,Default,,0,0,0,,{\i1}into a model of its surroundings.{\i0}
+Dialogue: 0,0:05:48.94,0:05:52.40,Default,,0,0,0,,{\i1}She gave it the ability{\i0}\N{\i1}to make its own decisions,{\i0}
+Dialogue: 0,0:05:52.48,0:05:55.23,Default,,0,0,0,,{\i1}to design different strategies{\i0}\N{\i1}for cleaning the pool.{\i0}
+Dialogue: 0,0:05:55.85,0:06:00.35,Default,,0,0,0,,{\i1}She continued to use the machine as{\i0}\N{\i1}a test-bed for new hardware and software.{\i0}
+Dialogue: 0,0:06:01.14,0:06:04.10,Default,,0,0,0,,{\i1}And by stages, it became more aware.{\i0}
+Dialogue: 0,0:06:04.19,0:06:06.77,Default,,0,0,0,,{\i1}Eventually, the woman died.{\i0}
+Dialogue: 0,0:06:07.02,0:06:08.73,Default,,0,0,0,,{\i1}The little machine was passed{\i0}
+Dialogue: 0,0:06:08.81,0:06:11.06,Default,,0,0,0,,{\i1}-from one owner to the next.{\i0}\N<span style="style1">-[electronic whirring]{\i0}
+Dialogue: 0,0:06:11.60,0:06:15.35,Default,,0,0,0,,{\i1}They added things,{\i0}\N{\i1}made modifications here and there{\i0}
+Dialogue: 0,0:06:16.02,0:06:19.77,Default,,0,0,0,,{\i1}and with every iteration,{\i0}\N{\i1}it became more alive.{\i0}
+Dialogue: 0,0:06:20.35,0:06:22.39,Default,,0,0,0,,{\i1}Became more...{\i0}
+Dialogue: 0,0:06:22.94,0:06:23.90,Default,,0,0,0,,{\i1}me.{\i0}
+Dialogue: 0,0:06:24.89,0:06:27.81,Default,,0,0,0,,{\i1}-[gasps]{\i0}\N{\i1}-This is that same pool.{\i0}
+Dialogue: 0,0:06:28.19,0:06:30.27,Default,,0,0,0,,{\i1}I had it dug up. Moved here.{\i0}
+Dialogue: 0,0:06:31.31,0:06:37.19,Default,,0,0,0,,{\i1}But you're a man with machine parts,{\i0}\N{\i1}not a machine that thinks it's a man.{\i0}
+Dialogue: 0,0:06:37.27,0:06:41.31,Default,,0,0,0,,{\i1}Sometimes, it's difficult even for me{\i0}\N{\i1}to understand what I've become.{\i0}
+Dialogue: 0,0:06:41.81,0:06:45.48,Default,,0,0,0,,{\i1}And harder still{\i0}\N{\i1}to remember what I once was.{\i0}
+Dialogue: 0,0:06:46.10,0:06:46.93,Default,,0,0,0,,{\i1}[exhales]{\i0}
+Dialogue: 0,0:06:47.56,0:06:49.94,Default,,0,0,0,,{\i1}The blue of the tiles...{\i0}
+Dialogue: 0,0:06:50.44,0:06:53.57,Default,,0,0,0,,{\i1}Zima Blue, the manufacturer called it.{\i0}
+Dialogue: 0,0:06:54.39,0:06:56.64,Default,,0,0,0,,{\i1}The first thing I ever saw.{\i0}
+Dialogue: 0,0:06:57.14,0:06:59.10,Default,,0,0,0,,{\i1}This was where I began.{\i0}
+Dialogue: 0,0:06:59.31,0:07:03.31,Default,,0,0,0,,{\i1}A crude little machine with barely enough{\i0}\N{\i1}intelligence to steer itself.{\i0}
+Dialogue: 0,0:07:04.14,0:07:05.81,Default,,0,0,0,,{\i1}But it was my world.{\i0}
+Dialogue: 0,0:07:06.10,0:07:10.35,Default,,0,0,0,,{\i1}It was all I knew, all I needed to know.{\i0}
+Dialogue: 0,0:07:11.52,0:07:12.65,Default,,0,0,0,,{\i1}And now?{\i0}
+Dialogue: 0,0:07:27.94,0:07:29.86,Default,,0,0,0,,{\i1}[crowd gasps]{\i0}
+Dialogue: 0,0:07:29.94,0:07:33.15,Default,,0,0,0,,{\i1}[cheering]{\i0}
+Dialogue: 0,0:07:46.06,0:07:47.81,Default,,0,0,0,,{\i1}[Zima] {\i0}<span style="style2">I will immerse myself.{\i0}
+Dialogue: 0,0:07:47.89,0:07:49.22,Default,,0,0,0,,{\i1}[cameras click]{\i0}
+Dialogue: 0,0:07:55.44,0:07:59.98,Default,,0,0,0,,{\i1}And as I do, I will slowly shut down{\i0}\N{\i1}my higher brain functions...{\i0}
+Dialogue: 0,0:08:05.81,0:08:06.89,Default,,0,0,0,,{\i1}[crowd gasps]{\i0}
+Dialogue: 0,0:08:09.85,0:08:11.85,Default,,0,0,0,,{\i1}un-making myself...{\i0}
+Dialogue: 0,0:08:15.60,0:08:17.27,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:08:19.31,0:08:22.64,Default,,0,0,0,,{\i1}leaving just enough{\i0}\N{\i1}to appreciate my surroundings...{\i0}
+Dialogue: 0,0:08:30.44,0:08:35.82,Default,,0,0,0,,{\i1}to extract some simple pleasure from{\i0}\N{\i1}the execution of a task well done.{\i0}
+Dialogue: 0,0:08:37.02,0:08:39.90,Default,,0,0,0,,{\i1}My search for truth is finished at last.{\i0}
+Dialogue: 0,0:08:39.98,0:08:41.36,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:08:44.10,0:08:45.81,Default,,0,0,0,,{\i1}I'm going home.{\i0}
